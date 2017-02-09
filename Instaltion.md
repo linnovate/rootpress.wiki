@@ -8,11 +8,10 @@ Enable multisite on woordpress.
 Install plugins.
 
 We use the following components :
-***
- Ubuntu 14.4
- php 5
- mysql
+  Ubuntu 14.4
+  php 5
+  mysql
  
 **Plugins:**
-Elementor 1.1.6 
-Site Setup Wizard 1.5.6
+  Elementor 1.1.6 
+  Site Setup Wizard 1.5.6
