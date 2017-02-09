@@ -7,9 +7,9 @@ We install wordpress on that.
 Enable multisite on woordpress.
 Install plugins.
 
-We use the following components :
-  Ubuntu 14.4
-  php 5
+We use the following components : <br>
+  Ubuntu 14.4 <br>
+  php 5 <br>
   mysql
  
 **Plugins:** <br>
