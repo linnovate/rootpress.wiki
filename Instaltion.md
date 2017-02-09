@@ -12,6 +12,6 @@ We use the following components :
   php 5
   mysql
  
-**Plugins:**
-  Elementor 1.1.6 
+**Plugins:** <br>
+  Elementor 1.1.6 <br> 
   Site Setup Wizard 1.5.6
