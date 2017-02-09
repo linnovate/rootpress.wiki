@@ -19,4 +19,9 @@ Install plugins.
 <br> <br><br>
 <b>Install links :</b> <br>
 Lamp : https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-14-04 
-
+<br>
+Elementor  : https://github.com/pojome/elementor/archive/v1.1.6.zip
+<br>
+Wordpress : https://wordpress.org/wordpress-4.6.1.tar.gz
+<br>
+Site Setup Wizard : https://github.com/neelakansha85/site-setup-wizard/archive/1.5.6.tar.gz
