@@ -15,3 +15,8 @@ Install plugins.
 <b>Plugins:</b> <br>
   Elementor 1.1.6 <br> 
   Site Setup Wizard 1.5.6
+
+<br> <br><br>
+<b>Install links :</b> <br>
+Lamp : https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-14-04 
+
