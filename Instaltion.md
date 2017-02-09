@@ -6,7 +6,7 @@ We setup ubuntu server with lamp.<br>
 We install wordpress on that.<br>
 Enable multisite on woordpress.<br>
 Install plugins.
-<br>
+<br><br>
 <b>We use the following components </b>: <br>
   Ubuntu 14.4 <br>
   php 5 <br>
