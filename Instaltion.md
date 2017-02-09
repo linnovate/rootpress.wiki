@@ -1,0 +1,18 @@
+Welcome to the rootpress wiki!
+
+To install wordpress we use the the following guide : https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-on-ubuntu-14-04
+
+We setup ubuntu server with lamp.
+We install wordpress on that.
+Enable multisite on woordpress.
+Install plugins.
+
+We use the following components :
+***
+ Ubuntu 14.4
+ php 5
+ mysql
+ 
+**Plugins:**
+Elementor 1.1.6 
+Site Setup Wizard 1.5.6
