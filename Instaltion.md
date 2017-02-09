@@ -10,7 +10,7 @@ Install plugins.
 We use the following components : <br>
   Ubuntu 14.4 <br>
   php 5 <br>
-  mysql
+  mysql <br><br>
  
 **Plugins:** <br>
   Elementor 1.1.6 <br> 
